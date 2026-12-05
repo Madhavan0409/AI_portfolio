@@ -126,7 +126,6 @@ Update the canonical URL in `index.html` if you attach a custom domain.
 
 ## Notes
 
-- The LinkedIn link is a placeholder — replace `https://www.linkedin.com/` with your profile URL.
 - Project screenshots are stored at 2× resolution for crisp rendering on high-DPI displays.
 - This is a personal portfolio, not a template product.
 
