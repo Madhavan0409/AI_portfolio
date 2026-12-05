@@ -23,9 +23,9 @@ It is deliberately lightweight — **no framework, no build step, no dependencie
 
 ### Screenshots
 
-![Portfolio hero](docs/screenshots/hero.png)
+![Portfolio hero](docs/screenshots/hero.png?v=2)
 
-![Project showcase](docs/screenshots/projects.png)
+![Project showcase](docs/screenshots/projects.png?v=2)
 
 <p align="center"><em>Hero and project grid, captured from the running site at 1440×900.</em></p>
 
