@@ -101,7 +101,7 @@ You can use any static server (`npx serve`, VS Code Live Server, etc.). Opening 
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select `main` and `/ (root)`, then save.
 
-The site will be published at:
+The site is live at:
 
 ```text
 https://madhavan0409.github.io/AI_portfolio/
